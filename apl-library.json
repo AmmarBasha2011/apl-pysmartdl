@@ -3,7 +3,7 @@
  "package": "pySmartDL",
  "version": "1.0.0",
  "title": "مكتبة pysmartdl للغة APL",
- "description": "مكتبة pySmartDL للغة APL. كلمات عربية للغة APL تلف حزمة pySmartDL.",
+ "description": "إدارة التنزيلات المتعدّدة بأسماء عربية: التقسيم والاستئناف والمصادقة.",
  "entry": "pysmartdl_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
